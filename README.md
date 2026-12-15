@@ -18,18 +18,18 @@
 
 ---
 
-## 👋 About me
+## <img src="./assets/icons/user.svg" width="24" height="24" align="absmiddle" alt=""/> About me
 
 I'm **Billel**, a freelance **full-stack web developer** and **UI/UX / graphic designer** based in Algeria.
 I design in Figma, build in **Webflow** and **Framer**, and write real applications in **TypeScript** when a project needs more than a site.
 
-- 🎨 Design and code in one head: the result looks right *and* works right.
-- ⚡ Clean, fast, responsive builds.
-- 🤝 Open to freelance projects. Say hi below.
+- <img src="./assets/icons/palette.svg" width="18" height="18" align="absmiddle" alt=""/> Design and code in one head: the result looks right *and* works right.
+- <img src="./assets/icons/zap.svg" width="18" height="18" align="absmiddle" alt=""/> Clean, fast, responsive builds.
+- <img src="./assets/icons/briefcase.svg" width="18" height="18" align="absmiddle" alt=""/> Open to freelance projects. Say hi below.
 
 ---
 
-## 🛠️ Toolbox
+## <img src="./assets/icons/wrench.svg" width="24" height="24" align="absmiddle" alt=""/> Toolbox
 
 <div align="center">
 
@@ -44,7 +44,7 @@ I design in Figma, build in **Webflow** and **Framer**, and write real applicati
 </div>
 
 <details>
-<summary><b>🎯 What I do (click to open)</b></summary>
+<summary><img src="./assets/icons/target.svg" width="18" height="18" align="absmiddle" alt=""/> <b>What I do (click to open)</b></summary>
 <br/>
 
 | | |
@@ -58,7 +58,7 @@ I design in Figma, build in **Webflow** and **Framer**, and write real applicati
 
 ---
 
-## 🚀 Featured projects
+## <img src="./assets/icons/rocket.svg" width="24" height="24" align="absmiddle" alt=""/> Featured projects
 
 <div align="center">
 
@@ -72,7 +72,7 @@ I design in Figma, build in **Webflow** and **Framer**, and write real applicati
 
 ---
 
-## 📊 GitHub stats
+## <img src="./assets/icons/chart.svg" width="24" height="24" align="absmiddle" alt=""/> GitHub stats
 
 <div align="center">
 
@@ -94,7 +94,7 @@ I design in Figma, build in **Webflow** and **Framer**, and write real applicati
 
 ---
 
-## 📬 Let's work together
+## <img src="./assets/icons/mail.svg" width="24" height="24" align="absmiddle" alt=""/> Let's work together
 
 <div align="center">
 
