@@ -3,18 +3,18 @@
 <img src="./assets/header.svg" alt="Billel Bouras, web developer and graphic designer" width="100%"/>
 
 <p>
-  <a href="https://billelbr.github.io/Billel_br/"><img src="https://img.shields.io/badge/Portfolio-7C5CFF?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://www.behance.net/billelbouras"><img src="https://img.shields.io/badge/Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white" alt="Behance"/></a>
-  <a href="https://www.linkedin.com/in/billel-bouras-31216231b"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://www.youtube.com/@Studio_Billel_Br"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
-  <a href="mailto:billelbouras31@gmail.com"><img src="https://img.shields.io/badge/Email-00A6D6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://billelbr.github.io/Billel_br/"><img src="https://img.shields.io/badge/Portfolio-1a63e6?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://www.behance.net/billelbouras"><img src="https://img.shields.io/badge/Behance-0f2347?style=for-the-badge&logo=behance&logoColor=7aa7ff" alt="Behance"/></a>
+  <a href="https://www.linkedin.com/in/billel-bouras-31216231b"><img src="https://img.shields.io/badge/LinkedIn-0f2347?style=for-the-badge&logo=linkedin&logoColor=7aa7ff" alt="LinkedIn"/></a>
+  <a href="https://www.youtube.com/@Studio_Billel_Br"><img src="https://img.shields.io/badge/YouTube-0f2347?style=for-the-badge&logo=youtube&logoColor=7aa7ff" alt="YouTube"/></a>
+  <a href="mailto:billelbouras31@gmail.com"><img src="https://img.shields.io/badge/Email-0f2347?style=for-the-badge&logo=gmail&logoColor=7aa7ff" alt="Email"/></a>
 </p>
 
 <a href="https://billelbr.github.io/Billel_br/">
-  <img src="./assets/portfolio-preview.jpg" alt="Preview of my 3D portfolio. Click to open it." width="100%"/>
+  <img src="./assets/portfolio-preview.jpg" alt="Preview of my portfolio: a Su-30SM fighter in 3D that follows the mouse. Click to open it." width="100%"/>
 </a>
 
-<p><b>Open the live portfolio</b>: 3D scene, mouse-reactive cards, real projects.<br/>
+<p><b>Open the live portfolio</b>: a real Su-30SM in 3D that follows your mouse (hold for afterburner, click for a barrel roll), Arabic / English, real projects.<br/>
 <a href="https://billelbr.github.io/Billel_br/">billelbr.github.io/Billel_br</a></p>
 
 </div>
@@ -63,7 +63,7 @@ I turn ideas into clean code and eye-catching visuals: responsive websites, apps
 - **[PositivStudio](https://github.com/BillelBR/PositivStudio)** `TypeScript`: a video editor for Windows that works with you and with AI: timeline editing, motion graphics, automatic subtitles, and an assistant for repetitive edits.
 - **[Verba](https://github.com/BillelBR/verba)** `Rust`: a writing assistant for every app on your computer: word suggestions, instant correction, offline translation between English, French and Arabic, and a wrong-keyboard fixer.
 - **[Gold Algeria](https://billelbr.github.io/dzgoldprice/)** `HTML` ([code](https://github.com/BillelBR/dzgoldprice)): live gold prices in Algeria for 18, 21, 22 and 24 carat, with charts and an Arabic / English switch.
-- **[My portfolio](https://billelbr.github.io/Billel_br/)** `HTML` ([code](https://github.com/BillelBR/Billel_br)): the 3D, mouse-reactive site above.
+- **[My portfolio](https://billelbr.github.io/Billel_br/)** `HTML` ([code](https://github.com/BillelBR/Billel_br)): the site above, with a 3D Su-30SM you can steer.
 
 <img src="./assets/divider.svg" alt="" width="100%"/>
 
@@ -86,8 +86,8 @@ I turn ideas into clean code and eye-catching visuals: responsive websites, apps
 **Have a project in mind?** Tell me about it.
 
 <p>
-  <a href="mailto:billelbouras31@gmail.com"><img src="https://img.shields.io/badge/Send_me_an_email-7C5CFF?style=for-the-badge&logo=gmail&logoColor=white" alt="Send me an email"/></a>
-  <a href="https://www.behance.net/billelbouras"><img src="https://img.shields.io/badge/See_my_design_work-1769FF?style=for-the-badge&logo=behance&logoColor=white" alt="See my design work"/></a>
+  <a href="mailto:billelbouras31@gmail.com"><img src="https://img.shields.io/badge/Send_me_an_email-1a63e6?style=for-the-badge&logo=gmail&logoColor=white" alt="Send me an email"/></a>
+  <a href="https://www.behance.net/billelbouras"><img src="https://img.shields.io/badge/See_my_design_work-0f2347?style=for-the-badge&logo=behance&logoColor=7aa7ff" alt="See my design work"/></a>
 </p>
 
 </div>
