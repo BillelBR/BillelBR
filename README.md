@@ -109,7 +109,7 @@ The site is a static page with no build step and no framework: Three.js, GSAP Sc
 
 <div align="center">
 <img src="./assets/tanks.svg" alt="A tank in Positiv colors plays itself across my GitHub contribution graph, shooting every active day" width="100%"/>
-<sub>A small 2D tank game that plays itself on my real contribution graph. It is rebuilt every 12 hours.</sub>
+<sub>A small 2D tank game that plays itself on my real contribution graph: the lime tank clears every active day, an orange enemy fires back, and then there is a boss. Rebuilt every 12 hours.</sub>
 </div>
 
 ## Source
