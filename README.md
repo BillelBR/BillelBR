@@ -74,7 +74,6 @@ SaaS operating system for a creative agency: requests, versioned review, files, 
 </tr>
 <tr>
 <td colspan="2" valign="top">
-<img src="./assets/canteen.webp" alt="Canteen Management dashboard: KPIs, monthly purchases chart, expense breakdown and remaining stock" width="100%"/><br/>
 <b>Canteen Management</b>: meals, suppliers, stock, users and daily operations with a dashboard, purchase charts and low-stock alerts. Built by me in code.<br/><sub>PHP · MySQL</sub>
 </td>
 </tr>
