@@ -89,7 +89,7 @@ The site is a static page with no build step and no framework: Three.js, GSAP Sc
 <tr>
 <td width="33%" valign="top"><a href="https://billelbr.github.io/Billel_br/#expertise"><img src="./assets/preview/expertise.jpg" alt="Pinned expertise section where each scroll step morphs a 3D shape"/></a><br/><sub><b>Scroll-driven 3D.</b> A pinned section where each step morphs the WebGL shape: browser, SaaS layers, torus knot, bézier.</sub></td>
 <td width="33%" valign="top"><a href="https://billelbr.github.io/Billel_br/#work"><img src="./assets/preview/work.jpg" alt="Horizontal gallery of projects"/></a><br/><sub><b>Project gallery.</b> Pinned and horizontal, draggable with the mouse, with parallax and card tilt.</sub></td>
-<td width="33%" valign="top"><a href="https://billelbr.github.io/Billel_br/#lab"><img src="./assets/preview/lab.jpg" alt="Gyro Core, a 3D model built only from code"/></a><br/><sub><b>3D Lab.</b> "Gyro Core" built only from code. Orbit it, switch material, or drop your own <code>.glb</code> on the viewer.</sub></td>
+<td width="33%" valign="top"><a href="https://billelbr.github.io/Billel_br/#lab"><img src="./assets/preview/lab.jpg" alt="Gyro Core, a 3D model built only from code"/></a><br/><sub><b>3D Lab.</b> "Gyro Core" built only from code. Orbit it, switch material, or drop your own <code>.glb</code> (colours and textures included), zoom, go full screen.</sub></td>
 </tr>
 </table>
 
