@@ -105,6 +105,13 @@ The site is a static page with no build step and no framework: Three.js, GSAP Sc
 
 </div>
 
+## Positiv Tanks
+
+<div align="center">
+<img src="./assets/tanks.svg" alt="A tank in Positiv colors plays itself across my GitHub contribution graph, shooting every active day" width="100%"/>
+<sub>A small 2D tank game that plays itself on my real contribution graph. It is rebuilt every 12 hours.</sub>
+</div>
+
 ## Source
 
 The portfolio code is in [BillelBR/Billel_br](https://github.com/BillelBR/Billel_br): a plain static site, no build step.
