@@ -3,11 +3,11 @@
 <img src="./assets/banner.svg" alt="Billel Bouras: full-stack developer. Web, SaaS and 3D." width="100%"/>
 
 <p>
-  <a href="https://billelbr.github.io/Billel_br/"><img src="https://img.shields.io/badge/Live_portfolio-3de0ff?style=for-the-badge&logo=githubpages&logoColor=05060a" alt="Live portfolio"/></a>
-  <a href="https://www.behance.net/billelbouras"><img src="https://img.shields.io/badge/Behance-0b1020?style=for-the-badge&logo=behance&logoColor=7aa7ff" alt="Behance"/></a>
-  <a href="https://www.linkedin.com/in/billel-bouras-31216231b/"><img src="https://img.shields.io/badge/LinkedIn-0b1020?style=for-the-badge&logo=linkedin&logoColor=7aa7ff" alt="LinkedIn"/></a>
-  <a href="https://www.youtube.com/@Studio_Billel_Br"><img src="https://img.shields.io/badge/YouTube-0b1020?style=for-the-badge&logo=youtube&logoColor=7aa7ff" alt="YouTube"/></a>
-  <a href="mailto:billelbouras31@gmail.com"><img src="https://img.shields.io/badge/Email-0b1020?style=for-the-badge&logo=gmail&logoColor=7aa7ff" alt="Email"/></a>
+  <a href="https://billelbr.github.io/Billel_br/"><img src="https://img.shields.io/badge/Live_portfolio-f0f879?style=for-the-badge&logo=githubpages&logoColor=211d1d" alt="Live portfolio"/></a>
+  <a href="https://www.behance.net/billelbouras"><img src="https://img.shields.io/badge/Behance-211d1d?style=for-the-badge&logo=behance&logoColor=f0f879" alt="Behance"/></a>
+  <a href="https://www.linkedin.com/in/billel-bouras-31216231b/"><img src="https://img.shields.io/badge/LinkedIn-211d1d?style=for-the-badge&logo=linkedin&logoColor=f0f879" alt="LinkedIn"/></a>
+  <a href="https://www.youtube.com/@Studio_Billel_Br"><img src="https://img.shields.io/badge/YouTube-211d1d?style=for-the-badge&logo=youtube&logoColor=f0f879" alt="YouTube"/></a>
+  <a href="mailto:billelbouras31@gmail.com"><img src="https://img.shields.io/badge/Email-211d1d?style=for-the-badge&logo=gmail&logoColor=f0f879" alt="Email"/></a>
 </p>
 
 <a href="https://billelbr.github.io/Billel_br/">
