@@ -28,7 +28,7 @@
     <g class="ring2"><ellipse cx="1000" cy="160" rx="84" ry="84" stroke="#3de0ff"/><ellipse cx="1000" cy="160" rx="30" ry="84" stroke="#3de0ff"/></g>
   </g>
   <circle cx="1000" cy="160" r="30" fill="url(#g)"/>
-  <text x="64" y="100" class="mono" font-size="15" fill="#3de0ff" letter-spacing="2">FULL-STACK DEVELOPER · DESIGNER  ×  POSITIV</text>
+  <text x="64" y="100" class="mono" font-size="15" fill="#3de0ff" letter-spacing="2">FULL-STACK DEVELOPER  ×  POSITIV</text>
   <text x="64" y="176" font-size="68" font-weight="700" fill="#eef1fb" letter-spacing="-2">Billel Bouras</text>
   <g font-size="34" font-weight="600" fill="url(#g)">
     <text x="64" y="236" class="w">I build websites that feel alive.</text>

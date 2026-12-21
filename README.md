@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.svg" alt="Billel Bouras: full-stack developer and designer. Web, SaaS, 3D and design." width="100%"/>
+<img src="./assets/banner.svg" alt="Billel Bouras: full-stack developer. Web, SaaS and 3D." width="100%"/>
 
 <p>
   <a href="https://billelbr.github.io/Billel_br/"><img src="https://img.shields.io/badge/Live_portfolio-3de0ff?style=for-the-badge&logo=githubpages&logoColor=05060a" alt="Live portfolio"/></a>
@@ -11,7 +11,7 @@
 </p>
 
 <a href="https://billelbr.github.io/Billel_br/">
-  <img src="./assets/preview/hero.jpg" alt="Portfolio hero: a living 3D blob that swells toward the mouse, the Billel × Positiv chip and the headline I build websites, SaaS platforms and real-time 3D." width="100%"/>
+  <img src="./assets/preview/hero.jpg" alt="Portfolio hero: a living 3D blob that swells toward the mouse, and the headline I build websites, SaaS platforms and real-time 3D." width="100%"/>
 </a>
 
 **[Open the live portfolio →](https://billelbr.github.io/Billel_br/)**
@@ -20,7 +20,7 @@
 
 ## About
 
-I'm **Billel Bouras**, a full-stack developer and graphic designer. I build fast websites, multi-role SaaS platforms and real-time 3D with Three.js, and I design the brand around them. **Blender** is my hobby: I love it and I'm learning it. I trained in graphic arts and taught myself to code by shipping real projects, so the same person draws the interface and wires it up.
+I'm **Billel Bouras**, a full-stack developer. I build fast websites, multi-role SaaS platforms and real-time 3D with Three.js, and  **Blender** is my hobby: I love it and I'm learning it. I trained in graphic arts and taught myself to code by shipping real projects, so the same person draws the interface and wires it up.
 
 ## Billel × Positiv
 
