@@ -6,16 +6,15 @@
     <style>
       text{font-family:'Segoe UI',Inter,'Helvetica Neue',Arial,sans-serif}
       .mono{font-family:'JetBrains Mono',Consolas,'SFMono-Regular',monospace}
+      .mark{animation:bob 6s ease-in-out infinite}
+      @keyframes bob{50%{transform:translateY(-8px)}}
       .orb1{animation:f1 9s ease-in-out infinite}
       .orb2{animation:f2 11s ease-in-out infinite}
-      .ring{transform-origin:1000px 160px;animation:spin 24s linear infinite}
-      .ring2{transform-origin:1000px 160px;animation:spin 36s linear infinite reverse}
       .w{opacity:0;animation:cycle 10s infinite}
       .w2{animation-delay:2s}.w3{animation-delay:4s}.w4{animation-delay:6s}.w5{animation-delay:8s}
       .cur{animation:blink 1s steps(1) infinite}
       @keyframes f1{50%{transform:translate(40px,-18px)}}
       @keyframes f2{50%{transform:translate(-36px,22px)}}
-      @keyframes spin{to{transform:rotate(360deg)}}
       @keyframes cycle{0%{opacity:0;transform:translateY(14px)}5%,17%{opacity:1;transform:translateY(0)}22%,100%{opacity:0;transform:translateY(-14px)}}
       @keyframes blink{50%{opacity:0}}
     </style>
@@ -23,11 +22,7 @@
   <rect width="1200" height="320" rx="22" fill="#211d1d"/>
   <g class="orb1"><circle cx="980" cy="130" r="190" fill="url(#glow)"/></g>
   <g class="orb2"><circle cx="760" cy="250" r="150" fill="url(#glow2)"/></g>
-  <g fill="none" stroke="#f2f2ed" stroke-opacity=".45" stroke-width="1.2">
-    <g class="ring"><ellipse cx="1000" cy="160" rx="120" ry="120"/><ellipse cx="1000" cy="160" rx="120" ry="42"/></g>
-    <g class="ring2"><ellipse cx="1000" cy="160" rx="84" ry="84" stroke="#f0f879"/><ellipse cx="1000" cy="160" rx="30" ry="84" stroke="#f0f879"/></g>
-  </g>
-  <circle cx="1000" cy="160" r="30" fill="url(#g)"/>
+  <g class="mark"><path transform="translate(1000 160) scale(12.6) translate(-67.15 -7.85)" d="M71.8464 5.7464C70.7662 5.85237 69.7507 6.21659 68.8477 6.77229C68.7105 6.85699 68.5587 6.72891 68.6225 6.5808C69.0121 5.67506 69.2623 3.52733 69.3403 2.55276C69.3691 2.19522 69.0734 1.90234 68.7147 1.90234H66.0409C65.7415 1.90234 65.4658 2.11178 65.4266 2.4084C65.2056 4.09013 63.914 6.83362 62.2866 7.10939C61.9892 7.15945 61.7891 7.44649 61.7891 7.74854V10.4053C61.7891 10.7649 62.0848 11.0615 62.443 11.031C63.5549 10.9359 64.5975 10.5997 65.5205 10.0757C65.661 9.99598 65.807 10.1312 65.7373 10.2772C65.2189 11.3636 64.9262 12.5655 64.9266 13.7933H68.8327C68.8327 11.9372 70.2169 9.97888 72.0065 9.66514C72.3051 9.61299 72.5041 9.32346 72.5041 9.02057V6.3722C72.5041 6.01049 72.2063 5.71094 71.8464 5.7464Z" fill="#f0f879"/></g>
   <text x="64" y="100" class="mono" font-size="15" fill="#f0f879" letter-spacing="2">FULL-STACK DEVELOPER  ×  POSITIV</text>
   <text x="64" y="176" font-size="68" font-weight="700" fill="#f2f2ed" letter-spacing="-2">Billel Bouras</text>
   <g font-size="34" font-weight="600" fill="url(#g)">
