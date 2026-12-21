@@ -1,0 +1,28 @@
+name: Positiv Tanks
+
+on:
+  schedule:
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Build the game from the public contribution graph
+        run: node scripts/tanks.mjs ${{ github.repository_owner }} assets/tanks.svg
+      - name: Commit if it changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/tanks.svg
+          git diff --cached --quiet || git commit -m "Positiv Tanks: refresh from the contribution graph"
+          git push
