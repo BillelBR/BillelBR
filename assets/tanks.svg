@@ -183,6 +183,7 @@
 <rect x="828" y="152" width="13" height="13" rx="3" fill="#2a2525"/>
 <rect x="844" y="152" width="13" height="13" rx="3" fill="#2a2525"/>
 <rect x="844" y="152" width="13" height="13" rx="3" fill="#c2cc57"><animate attributeName="opacity" dur="15.62s" repeatCount="indefinite" values="1;1;0;0;1;1" keyTimes="0;0.49119;0.49375;0.86557;0.92318;1"/></rect>
+<rect x="860" y="152" width="13" height="13" rx="3" fill="#2a2525"/>
 <rect x="28" y="168" width="13" height="13" rx="3" fill="#2a2525"/>
 <rect x="44" y="168" width="13" height="13" rx="3" fill="#2a2525"/>
 <rect x="44" y="168" width="13" height="13" rx="3" fill="#c2cc57"><animate attributeName="opacity" dur="15.62s" repeatCount="indefinite" values="1;1;0;0;1;1" keyTimes="0;0.09463;0.09719;0.86557;0.92318;1"/></rect>
