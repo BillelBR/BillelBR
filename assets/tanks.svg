@@ -240,6 +240,7 @@
 <rect x="828" y="168" width="13" height="13" rx="3" fill="#2a2525"/>
 <rect x="844" y="168" width="13" height="13" rx="3" fill="#2a2525"/>
 <rect x="844" y="168" width="13" height="13" rx="3" fill="#c2cc57"><animate attributeName="opacity" dur="15.62s" repeatCount="indefinite" values="1;1;0;0;1;1" keyTimes="0;0.46444;0.467;0.86557;0.92318;1"/></rect>
+<rect x="860" y="168" width="13" height="13" rx="3" fill="#2a2525"/>
 <rect x="28" y="184" width="13" height="13" rx="3" fill="#2a2525"/>
 <rect x="44" y="184" width="13" height="13" rx="3" fill="#2a2525"/>
 <rect x="44" y="184" width="13" height="13" rx="3" fill="#59602a"><animate attributeName="opacity" dur="15.62s" repeatCount="indefinite" values="1;1;0;0;1;1" keyTimes="0;0.06788;0.07044;0.86557;0.92318;1"/></rect>
