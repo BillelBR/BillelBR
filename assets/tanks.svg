@@ -406,6 +406,7 @@
 <rect x="812" y="216" width="13" height="13" rx="3" fill="#2a2525"/>
 <rect x="828" y="216" width="13" height="13" rx="3" fill="#2a2525"/>
 <rect x="844" y="216" width="13" height="13" rx="3" fill="#2a2525"/>
+<rect x="860" y="216" width="13" height="13" rx="3" fill="#2a2525"/>
 <line x1="28" x2="872" y1="323" y2="323" stroke="#f2f2ed" stroke-opacity=".18" stroke-dasharray="2 6"/>
 <circle cx="50.5" r="3" fill="#fe572a" opacity="0"><animate attributeName="opacity" dur="16.07s" repeatCount="indefinite" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.05983;0.06598;1"/><animate attributeName="cy" dur="16.07s" repeatCount="indefinite" values="286;286;197;197" keyTimes="0;0.05983;0.06598;1"/></circle>
 <circle cx="50.5" cy="190.5" r="2" fill="none" stroke="#fe572a" stroke-width="2" opacity="0"><animate attributeName="r" dur="16.07s" repeatCount="indefinite" values="2;2;13;13" keyTimes="0;0.06598;0.08589;1"/><animate attributeName="opacity" dur="16.07s" repeatCount="indefinite" values="0;0;.95;0;0" keyTimes="0;0.06598;0.06723;0.08589;1"/></circle>
