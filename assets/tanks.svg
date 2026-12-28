@@ -128,6 +128,7 @@
 <rect x="828" y="136" width="13" height="13" rx="3" fill="#2a2525"/>
 <rect x="844" y="136" width="13" height="13" rx="3" fill="#2a2525"/>
 <rect x="844" y="136" width="13" height="13" rx="3" fill="#f0f879"><animate attributeName="opacity" dur="15.97s" repeatCount="indefinite" values="1;1;0;0;1;1" keyTimes="0;0.51284;0.51535;0.86851;0.92486;1"/></rect>
+<rect x="860" y="136" width="13" height="13" rx="3" fill="#2a2525"/>
 <rect x="28" y="152" width="13" height="13" rx="3" fill="#2a2525"/>
 <rect x="44" y="152" width="13" height="13" rx="3" fill="#2a2525"/>
 <rect x="60" y="152" width="13" height="13" rx="3" fill="#2a2525"/>
